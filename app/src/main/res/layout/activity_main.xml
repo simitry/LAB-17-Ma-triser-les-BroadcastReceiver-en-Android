@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!--
+        Status text:
+        Shows whether the dynamic receiver is currently registered.
+    -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/status_inactive"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Space between the status and the first button. -->
+    <Space
+        android:layout_width="1dp"
+        android:layout_height="24dp" />
+
+    <!-- Button used to register/unregister the dynamic receiver. -->
+    <Button
+        android:id="@+id/btnToggleAirplane"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/enable_airplane_receiver" />
+
+    <!-- Small space between the two lab actions. -->
+    <Space
+        android:layout_width="1dp"
+        android:layout_height="12dp" />
+
+    <!-- Button used to send the app custom broadcast. -->
+    <Button
+        android:id="@+id/btnSendCustom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/send_custom_broadcast" />
+
+</LinearLayout>

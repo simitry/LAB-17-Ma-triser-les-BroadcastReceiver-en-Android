@@ -1,0 +1,71 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:2:1-57:12
+INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:2:1-57:12
+INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:2:1-57:12
+INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:2:1-57:12
+	package
+		INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:8:5-81
+	android:name
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:8:22-78
+application
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:10:5-56:19
+INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:10:5-56:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:12:9-41
+	android:allowBackup
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:11:9-35
+	android:theme
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:13:9-40
+activity#com.example.receiverdemo.MainActivity
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:20:9-28:20
+	android:exported
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:22:13-36
+	android:name
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:21:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:23:13-27:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:24:17-69
+	android:name
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:26:17-77
+	android:name
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:26:27-74
+receiver#com.example.receiverdemo.BootReceiver
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:34:9-40:20
+	android:exported
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:36:13-37
+	android:name
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:35:13-41
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:37:13-39:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:38:17-79
+	android:name
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:38:25-76
+receiver#com.example.receiverdemo.CustomEventReceiver
+ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:47:9-49:40
+	android:exported
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:49:13-37
+	android:name
+		ADDED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml:48:13-48
+uses-sdk
+INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Simitry\Desktop\lab1\app\src\main\AndroidManifest.xml

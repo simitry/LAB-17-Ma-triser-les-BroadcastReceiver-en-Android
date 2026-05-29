@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReceiverDemo</string>
+    <string name="status_inactive">Receiver Mode Avion : DESACTIVE</string>
+    <string name="enable_airplane_receiver">Activer Receiver Avion</string>
+    <string name="send_custom_broadcast">Envoyer Custom Broadcast</string>
+</resources>

@@ -1,0 +1,55 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.receiverdemo.app-debug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\Simitry\\Desktop\\lab1\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,107",
+                        "endColumns": "51,46",
+                        "endOffsets": "102,149"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Simitry\\Desktop\\lab1\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "417"
+                    },
+                    "to": {
+                        "startLines": "8",
+                        "startColumns": "4",
+                        "startOffsets": "431",
+                        "endLines": "13",
+                        "endColumns": "12",
+                        "endOffsets": "793"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Simitry\\Desktop\\lab1\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "2,4,5,3",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,181,257,105",
+                        "endColumns": "49,75,74,75",
+                        "endOffsets": "100,252,327,176"
+                    },
+                    "to": {
+                        "startLines": "4,5,6,7",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "154,204,280,355",
+                        "endColumns": "49,75,74,75",
+                        "endOffsets": "199,275,350,426"
+                    }
+                }
+            ]
+        }
+    ]
+}
